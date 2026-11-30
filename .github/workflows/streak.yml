@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 env:
-  BASE: https://streak-stats.demolab.com/?user=yuki4266&hide_border=true&background=00000000&ring=F4795B&fire=F4795B&currStreakLabel=F4795B
+  BASE: https://streak-stats.demolab.com/?user=mme887056-creator&hide_border=true&background=00000000&ring=F4795B&fire=F4795B&currStreakLabel=F4795B
 
 jobs:
   bake:
